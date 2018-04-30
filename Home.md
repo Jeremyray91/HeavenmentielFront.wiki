@@ -1,0 +1,1 @@
+Attention, lorsque vous clonez le repo sur votre PC, vous n'aurez pas le dossier node_modules car il est configuré par Angular par défaut pour être ignoré. Il faut donc ouvrir un terminal, vous placer dans le dossier ou vous avez cloné le repo puis ensuite taper la commande "npm install"
